@@ -1,3 +1,0 @@
-Name: Chaitanya
-Course: DevOps
-Learned: GitHub helps me track versions and work with a team easily.
